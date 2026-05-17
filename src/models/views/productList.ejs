@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title><%= title %></title></head>
+<body>
+  <h1>Товары</h1>
+  <ul>
+    <% products.forEach(product => { %>
+      <li><%= product.name %> – <%= product.price %> руб. (Остаток: <%= product.stock %>)</li>
+    <% }); %>
+  </ul>
+  <a href="/products/new">Добавить товар</a>
+</body>
+</html>
